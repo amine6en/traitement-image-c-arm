@@ -1,0 +1,5 @@
+*.o
+transformer
+image_bits_include.h
+image_bits_content.c
+resultat.bm
